@@ -247,6 +247,48 @@ document.addEventListener("DOMContentLoaded", () => {
 
             live: "#"
 
+        },
+        CCL: {
+
+            number: "05",
+
+            title: "CCL – Internship Management System",
+
+            description:
+                "Full-Stack Web Application | Domain: Internship Management & Workflow Automation",
+
+            about:
+                "Designed and developed a complete Internship Management System for Central Coalfields Limited (CCL), streamlining the entire internship process from student registration to final certificate generation.",
+
+            features: [
+                "Student Registration: Students can register and submit internship applications through an online form.",
+                "System Department Approval: The System Department can review, approve, or reject applications.",
+                "GM Office Approval: Approved applications are forwarded to the GM Office for final approval.",
+                "Mentor Allocation: The GM Office can assign mentors, internship duration (months), and internship locations.",
+                "Internship Management: Students can track their application status and internship progress through their dashboard.",
+                "Certificate Generation: After successful internship completion, students can download their certificates directly from the portal.",
+                "<strong style='color: #000;'>Demo Feature – Accelerated Certificate Generation: Certificate generation timeline is shortened to 2 minutes after GM Office approval for quick testing.</strong>",
+                "<strong style='color: #000;'>Demo Feature – Quick Admin Login: Pre-configured Admin 1 & Admin 2 demo login credentials on the login page for instant dashboard exploration.</strong>"
+            ],
+
+            technologies: [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Java Spring Boot",
+                "MongoDB"
+            ],
+
+            role:
+                "Full-Stack Developer — Built an End-to-End Internship Workflow featuring Role-Based Access & Management, Multi-Level Approval System, Automated Mentor Allocation, Application Status Tracking, Digital Certificate Generation, and Interactive Student & Admin Dashboards.",
+
+            learning:
+                "Implemented enterprise workflow automation, role-based access control, Spring Boot REST APIs, and MongoDB integration. Note: The shortened 2-minute certificate timeline and pre-configured admin credentials are demonstration-specific configurations implemented to make project testing easier and faster.",
+
+            github: "https://github.com/codewithharsh26",
+
+            live: "https://ccl-internship-portal-fontend.vercel.app/"
+
         }
 
     };
@@ -775,7 +817,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const li =
                     document.createElement("li");
 
-                li.textContent =
+                li.innerHTML =
                     feature;
 
                 modalFeatures.appendChild(li);
